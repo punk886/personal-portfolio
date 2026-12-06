@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0a0a0a"/>
+  <rect x="0" y="0" width="800" height="64" fill="#141414"/>
+  <circle cx="36" cy="32" r="8" fill="url(#g)"/>
+  <text x="58" y="39" font-family="sans-serif" font-size="20" fill="#ffffff">TaskFlow</text>
+  <g font-family="sans-serif" font-size="14">
+    <rect x="48" y="96" width="210" height="352" rx="12" fill="#141414"/>
+    <text x="68" y="128" fill="#a3a3a3">TODO</text>
+    <rect x="68" y="146" width="170" height="48" rx="8" fill="#1f1f1f"/>
+    <rect x="68" y="206" width="170" height="48" rx="8" fill="#1f1f1f"/>
+    <rect x="68" y="266" width="170" height="48" rx="8" fill="#1f1f1f"/>
+    <rect x="295" y="96" width="210" height="352" rx="12" fill="#141414"/>
+    <text x="315" y="128" fill="#a3a3a3">IN PROGRESS</text>
+    <rect x="315" y="146" width="170" height="48" rx="8" fill="url(#g)" opacity="0.28"/>
+    <rect x="315" y="206" width="170" height="48" rx="8" fill="#1f1f1f"/>
+    <rect x="542" y="96" width="210" height="352" rx="12" fill="#141414"/>
+    <text x="562" y="128" fill="#a3a3a3">DONE</text>
+    <rect x="562" y="146" width="170" height="48" rx="8" fill="#1f1f1f"/>
+    <rect x="562" y="206" width="170" height="48" rx="8" fill="#1f1f1f"/>
+  </g>
+</svg>
